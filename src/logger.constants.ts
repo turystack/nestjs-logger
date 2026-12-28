@@ -1,0 +1,2 @@
+export const LOGGER_ADAPTER = Symbol('LOGGER_ADAPTER')
+export const LOGGER_MODULE_OPTIONS = Symbol('LOGGER_MODULE_OPTIONS')
